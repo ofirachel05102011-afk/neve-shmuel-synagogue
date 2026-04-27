@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #b8860b;
+  --color-gold-light: #d4a52a;
+  --color-gold-dark: #8b6508;
+  --color-navy: #1e2952;
+  --color-navy-light: #2d3a6b;
+  --color-cream: #faf6ed;
+  --color-warm: #f5ebd6;
+  --color-brown: #5c3d2e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Heebo", system-ui, sans-serif;
+  background-color: #faf6ed;
+  color: #2a2a2a;
+  margin: 0;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Frank Ruhl Libre", serif;
+}
